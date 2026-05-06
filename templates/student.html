@@ -1,0 +1,14 @@
+<h2>Student Dashboard ({{sid}})</h2>
+
+<table border="1">
+<tr><th>Date</th><th>Status</th></tr>
+
+{% for r in data %}
+<tr>
+<td>{{r[2]}}</td>
+<td>{{r[3]}}</td>
+</tr>
+{% endfor %}
+</table>
+
+<a href="/logout">Logout</a>

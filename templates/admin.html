@@ -1,0 +1,18 @@
+<h2>Admin Dashboard</h2>
+
+<form method="post" action="/mark">
+<select name="student_id">
+{% for s in students %}
+<option value="{{s[0]}}">{{s[1]}} - {{s[2]}}{{s[3]}}</option>
+{% endfor %}
+</select>
+
+<select name="status">
+<option>Present</option>
+<option>Absent</option>
+</select>
+
+<button>Mark Attendance</button>
+</form>
+
+<a href="/logout">Logout</a>
